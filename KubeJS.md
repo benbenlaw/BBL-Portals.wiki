@@ -25,5 +25,6 @@ PortalEvents.register(event => {
 
 
         .tint(0x87CEEB) // Sky blue color
+        .tintColor(45, 65, 101) // as rgb only use one
 })
 ```
