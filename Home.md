@@ -5,4 +5,6 @@ A huge part of this code comes from the Custom Portal API: https://www.curseforg
 
 https://github.com/AzureDoom/customportalapi-reforged
 
-It also implements KubeJS support from Portal JS and includes support for some of the new fields and settings that I have added.
+It also implements KubeJS support from Portal JS and includes support for some of the new fields and settings that I have added. https://www.curseforge.com/minecraft/mc-mods/portaljs and https://github.com/wolfieboy09/PortalJS/
+
+So a huge thanks to [wolfieboy09](https://github.com/wolfieboy09) for portal JS and [AzureDoom](https://github.com/AzureDoom/customportalapi-reforged/commits?author=AzureDoom)
