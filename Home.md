@@ -1,10 +1,21 @@
-Welcome to the BBL-Portals wiki!
+BBL-Portals Wiki
 
-A huge part of this code comes from the Custom Portal API: https://www.curseforge.com/minecraft/mc-mods/custom-portal-api-reforged
-, which is licensed under MIT. This mod aims to add more functionality as well as provide support for 1.21.1, since the original project is now archived.
+A large portion of this mod is built on top of existing MIT-licensed projects:
 
-https://github.com/AzureDoom/customportalapi-reforged
+Custom Portal API (Reforged) by [AzureDoom](https://github.com/AzureDoom/customportalapi-reforged)
 
-It also implements KubeJS support from Portal JS and includes support for some of the new fields and settings that I have added. https://www.curseforge.com/minecraft/mc-mods/portaljs and https://github.com/wolfieboy09/PortalJS/
+Original project: [CurseForge link](https://www.curseforge.com/minecraft/mc-mods/custom-portal-api-reforged)
 
-So a huge thanks to [wolfieboy09](https://github.com/wolfieboy09) for portal JS and [AzureDoom](https://github.com/AzureDoom/customportalapi-reforged/commits?author=AzureDoom) :)
+This mod extends the API with additional functionality and provides support for Minecraft 1.21.1, since the original project is now archived.
+
+Portal JS / KubeJS support by [wolfieboy09](https://github.com/wolfieboy09)
+
+Original project: [CurseForge link](https://www.curseforge.com/minecraft/mc-mods/portaljs)
+
+This mod integrates some of the new fields and settings introduced in Portal JS.
+
+A huge thanks to [AzureDoom](https://github.com/AzureDoom/customportalapi-reforged/commits?author=AzureDoom)
+ and [wolfieboy09](https://github.com/wolfieboy09)
+ for creating these fantastic projects!
+
+License: Portions of this mod are MIT-licensed. The full MIT license text is included in this repository.
