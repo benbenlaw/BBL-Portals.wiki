@@ -1,5 +1,8 @@
 Welcome to the BBL-Portals wiki!
 
-A huge part of this code comes from Custom Portal API https://www.curseforge.com/minecraft/mc-mods/custom-portal-api-reforged under MIT. This mod aims to add more functionality as well as provide support for 1.21.1 seeing as the project is now archived
-<img width="1200" height="80" alt="image" src="https://github.com/user-attachments/assets/ae3b95bc-d8a8-4078-848e-05b66274c859" />
-It also impliment the kubejs support from portal js and has support for some on the new fields and setting i have added
+A huge part of this code comes from the Custom Portal API: https://www.curseforge.com/minecraft/mc-mods/custom-portal-api-reforged
+, which is licensed under MIT. This mod aims to add more functionality as well as provide support for 1.21.1, since the original project is now archived.
+
+https://github.com/AzureDoom/customportalapi-reforged
+
+It also implements KubeJS support from Portal JS and includes support for some of the new fields and settings that I have added.
