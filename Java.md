@@ -19,3 +19,31 @@ private void commonSetup(FMLCommonSetupEvent event) {
         });
 })
 ```
+You can also change the sound and have certain things happen post and pre teleportation
+
+```js
+            event.enqueueWork(() -> {
+                CustomPortalBuilder.beginPortal()
+                        .frameBlock(Blocks.DIAMOND_BLOCK)
+                        .lightWithItem(Items.FLINT_AND_STEEL)
+                        .destDimID(Level.END.location())
+                        .customFrameTester(Portals.VANILLAPORTAL_FRAMETESTER)
+                        .tintColor(45, 65, 101)
+                        .portalTexture(PortalTextures.MOLTEN)
+                        .showInJEI(false)
+                        .registerBeforeTPEvent(entity -> {
+                            if (entity instanceof Player player) {
+                                player.sendSystemMessage(Component.literal("Before teleport!"));
+                            }
+                            return ShouldTeleport.CONTINUE_TP;
+                        })
+                        .registerInPortalAmbienceSound(player -> new PortalSoundEvent(SoundEvents.TNT_PRIMED, 1.0F, 1.0F))
+                        .registerPostTPPortalAmbience(player -> new PortalSoundEvent(SoundEvents.END_PORTAL_SPAWN, 1.0F, 1.0F))
+                        .registerPostTPEvent(entity -> {
+                            if (entity instanceof Player player) {
+                                player.sendSystemMessage(Component.literal("After teleport!"));
+                            }
+                        })
+                        .registerPortal();
+            });
+```
