@@ -1,5 +1,7 @@
 Can be used inside a mod 
 
+Note for 26.1.2 Level.END.location() becomes Level.END.identifier() as per vanilla change everything else should work 
+
 Add this to mod constructor
 ```js
 eventBus.addListener(this::commonSetup);
