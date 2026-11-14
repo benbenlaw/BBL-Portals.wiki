@@ -1,6 +1,6 @@
 Can be used inside a mod 
 
-Note for 26.1.2 Level.END.location() becomes Level.END.identifier() as per vanilla change everything else should work 
+Note for 26.1.2 Level.END.location() becomes Level.END.identifier() as per vanilla change everything else should work . See from https://github.com/benbenlaw/BBL-Portals/blob/5652098418cf92f1cf1b144d5930952c034f2d3d/src/main/java/com/benbenlaw/portals/Portals.java#L78 to see more examples of portals 
 
 Add this to mod constructor
 ```js
